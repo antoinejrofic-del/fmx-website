@@ -1,0 +1,19 @@
+FMX — FEDERAÇÃO FORMAX
+Sitio web estático para publicar en Netlify.
+
+PUBLICAR DESDE EL CELULAR:
+1. Descarga y descomprime FMX-Netlify.zip en tu teléfono.
+2. Entra en https://app.netlify.com/drop
+3. Inicia sesión con la misma cuenta de Netlify.
+4. Sube la carpeta fmx_site (la carpeta que contiene index.html y assets).
+5. Espera a que Netlify publique el sitio y te muestre el enlace.
+
+ARCHIVOS:
+- index.html: página principal.
+- assets/fmx-logo.png: logo oficial.
+- assets/fmx-banner.png: banner oficial.
+
+NOTA:
+Esta primera versión es informativa y estática. Para cambiar textos, calendario o secciones,
+se modifica index.html y se vuelve a publicar la carpeta. Las noticias, fotos y capturas
+de clasificación se pueden añadir en futuras versiones.

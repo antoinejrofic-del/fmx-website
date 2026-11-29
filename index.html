@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="FMX — Federação Formax. Compromiso, respeto y competición.">
+<title>FMX — Federação Formax</title>
+<style>
+:root{--red:#ed101b;--red2:#a9000b;--bg:#080808;--panel:#121212;--line:#292929;--muted:#aaa;--white:#f5f5f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}.topline{height:4px;background:linear-gradient(90deg,#650008,var(--red),#ff7379,var(--red),#650008)}
+header{position:sticky;top:0;z-index:20;background:rgba(7,7,7,.96);backdrop-filter:blur(12px);border-bottom:1px solid #252525}
+.navwrap{max-width:1200px;margin:auto;padding:10px 18px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}.brand img{width:68px;height:42px;object-fit:contain}.brand span{font-weight:900;letter-spacing:2px;font-size:13px}
+nav{display:flex;gap:17px;align-items:center;overflow:auto;white-space:nowrap;font-size:12px;text-transform:uppercase;font-weight:800;letter-spacing:.7px}
+nav a{color:#ccc;padding:10px 0}nav a:hover{color:#fff;border-bottom:2px solid var(--red)}
+.hero{max-width:1200px;margin:22px auto 0;padding:0 18px}.banner{width:100%;display:block;aspect-ratio:1536/512;object-fit:cover;border:1px solid #3a1013;border-radius:8px;box-shadow:0 12px 50px #000}
+.hero-caption{display:flex;justify-content:space-between;align-items:center;gap:15px;margin:17px 2px 0;flex-wrap:wrap}.eyebrow{color:#ff3943;font-size:11px;font-weight:900;letter-spacing:3px;text-transform:uppercase}.hero h1{font-size:clamp(27px,5vw,52px);line-height:1;margin:8px 0;font-weight:1000;letter-spacing:-1.5px}.hero p{color:#bbb;margin:0;line-height:1.6}.pill{display:inline-block;border:1px solid #5b171b;color:#ff5961;padding:9px 13px;border-radius:3px;font-size:11px;font-weight:900;letter-spacing:1px}
+main{max-width:1200px;margin:0 auto;padding:30px 18px 70px}.section{padding:26px 0;border-bottom:1px solid var(--line);scroll-margin-top:85px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:17px}.section-head h2{font-size:23px;margin:0;text-transform:uppercase;letter-spacing:1px}.section-head h2:before{content:"";display:inline-block;width:5px;height:22px;background:var(--red);margin-right:10px;vertical-align:-4px}.section-head p{color:var(--muted);font-size:12px;margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.card{background:linear-gradient(145deg,#171717,#0e0e0e);border:1px solid #292929;border-radius:6px;padding:17px;min-height:125px}.card .tag{font-size:10px;color:#ff515a;letter-spacing:1.6px;font-weight:900;text-transform:uppercase}.card h3{margin:9px 0 7px;font-size:16px;text-transform:uppercase}.card p{color:#aaa;font-size:13px;line-height:1.55;margin:0}.empty{border:1px dashed #454545;border-radius:6px;padding:22px;color:#aaa;text-align:center;line-height:1.6;font-size:13px;background:#0d0d0d}
+.race-list{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.race{display:flex;align-items:center;gap:12px;background:#111;border:1px solid #292929;padding:12px;border-radius:5px}.round{color:#ff4a54;font-size:11px;font-weight:900;min-width:34px}.race strong{font-size:13px}.race small{display:block;color:#999;margin-top:4px;font-size:11px}
+.notice{background:#19090b;border:1px solid #57151b;border-left:4px solid var(--red);padding:15px;color:#ddd;font-size:13px;line-height:1.6;border-radius:4px}
+footer{border-top:1px solid #292929;background:#050505;padding:25px 18px;text-align:center;color:#888;font-size:11px;letter-spacing:1px}footer img{width:85px;height:45px;object-fit:contain;display:block;margin:0 auto 10px}
+@media(max-width:760px){.navwrap{align-items:flex-start;flex-direction:column;gap:5px}.brand img{width:58px;height:35px}nav{width:100%;gap:15px;padding-bottom:4px}.hero{margin-top:14px}.hero-caption{align-items:flex-start}.grid{grid-template-columns:1fr 1fr}.race-list{grid-template-columns:1fr}.section-head{align-items:flex-start;flex-direction:column}.section{padding:22px 0}}
+@media(max-width:420px){.grid{grid-template-columns:1fr}.hero h1{font-size:29px}}
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<header>
+  <div class="navwrap">
+    <a class="brand" href="#inicio"><img src="assets/fmx-logo.png" alt="Logo FMX"><span>FEDERAÇÃO FORMAX</span></a>
+    <nav aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a><a href="#paddock">Paddock</a><a href="#noticias">Noticias</a><a href="#fexports">FEXPORTS</a><a href="#calendario">Calendario</a><a href="#clasificacion">Clasificación</a>
+    </nav>
+  </div>
+</header>
+<section class="hero" id="inicio">
+  <img class="banner" src="assets/fmx-banner.png" alt="Banner oficial FMX — Virtual Championship">
+  <div class="hero-caption">
+    <div><div class="eyebrow">Virtual Championship</div><h1>FMX — FEDERAÇÃO FORMAX</h1><p>Compromiso, respeto y competición.</p></div>
+    <span class="pill">TEMPORADA OFICIAL</span>
+  </div>
+</section>
+<main>
+  <section class="section" id="paddock">
+    <div class="section-head"><h2>Paddock</h2><p>El espacio de las escuderías y sus pilotos</p></div>
+    <div class="grid">
+      <article class="card"><span class="tag">Escuderías</span><h3>El paddock FMX</h3><p>Próximamente: perfiles de equipos, pilotos, presentaciones y actividad de cada escudería.</p></article>
+      <article class="card"><span class="tag">Comunicados</span><h3>Voces del paddock</h3><p>Publica aquí declaraciones, anuncios y novedades de los equipos.</p></article>
+      <article class="card"><span class="tag">Galería</span><h3>Dentro de la pista</h3><p>Espacio reservado para fotografías de entrenamientos, clasificación y carreras.</p></article>
+    </div>
+  </section>
+  <section class="section" id="noticias">
+    <div class="section-head"><h2>Noticias</h2><p>Actualidad y comunicados oficiales</p></div>
+    <div class="empty">Aún no hay noticias publicadas.<br>Las noticias oficiales de FMX aparecerán aquí.</div>
+  </section>
+  <section class="section" id="fexports">
+    <div class="section-head"><h2>FMX × FEXPORTS</h2><p>Invitados especiales según cada Gran Premio</p></div>
+    <div class="empty">Próximamente, invitaciones y colaboraciones especiales de FEXPORTS vinculadas a los circuitos del calendario.</div>
+  </section>
+  <section class="section" id="calendario">
+    <div class="section-head"><h2>Calendario</h2><p>12 Grandes Premios · calendario de la temporada</p></div>
+    <div class="race-list">
+      <div class="race"><span class="round">01</span><div><strong>Japón — Suzuka</strong><small>Gran Premio de Japón</small></div></div>
+      <div class="race"><span class="round">02</span><div><strong>Alemania — Hockenheim</strong><small>Gran Premio de Alemania</small></div></div>
+      <div class="race"><span class="round">03</span><div><strong>España — Madring</strong><small>Gran Premio de España</small></div></div>
+      <div class="race"><span class="round">04</span><div><strong>Mónaco — Monte Carlo</strong><small>Gran Premio de Mónaco</small></div></div>
+      <div class="race"><span class="round">05</span><div><strong>España — Barcelona</strong><small>Gran Premio de Barcelona</small></div></div>
+      <div class="race"><span class="round">06</span><div><strong>Reino Unido — Silverstone</strong><small>Gran Premio de Gran Bretaña</small></div></div>
+      <div class="race"><span class="round">07</span><div><strong>Brasil — Interlagos</strong><small>Gran Premio de São Paulo</small></div></div>
+      <div class="race"><span class="round">08</span><div><strong>Estados Unidos — Austin</strong><small>Gran Premio de Estados Unidos</small></div></div>
+      <div class="race"><span class="round">09</span><div><strong>México — Hermanos Rodríguez</strong><small>Gran Premio de México</small></div></div>
+      <div class="race"><span class="round">10</span><div><strong>Italia — Monza</strong><small>Gran Premio de Italia</small></div></div>
+      <div class="race"><span class="round">11</span><div><strong>Francia — Paul Ricard</strong><small>Gran Premio de Francia</small></div></div>
+      <div class="race"><span class="round">12</span><div><strong>Abu Dhabi — Yas Marina</strong><small>Gran Premio de Abu Dhabi · Final</small></div></div>
+    </div>
+  </section>
+  <section class="section" id="clasificacion">
+    <div class="section-head"><h2>Clasificación</h2><p>Campeonato de pilotos y constructores</p></div>
+    <div class="grid">
+      <article class="card"><span class="tag">World Drivers’ Championship</span><h3>Campeonato de pilotos</h3><p>La tabla oficial se publicará aquí mediante una imagen actualizada.</p></article>
+      <article class="card"><span class="tag">World Constructors’ Championship</span><h3>Campeonato de constructores</h3><p>La clasificación de escuderías se publicará aquí mediante una imagen actualizada.</p></article>
+      <article class="card"><span class="tag">Resultados</span><h3>Resultados de carrera</h3><p>Publicaciones con los resultados oficiales de cada Gran Premio.</p></article>
+    </div>
+  </section>
+  <section class="section">
+    <div class="notice"><strong>FMX — Compromiso, respeto y competición.</strong><br>Federación de automovilismo virtual. Toda la información de esta web será publicada y actualizada manualmente por la organización.</div>
+  </section>
+</main>
+<footer><img src="assets/fmx-logo.png" alt="FMX"><div>FMX — FEDERAÇÃO FORMAX</div><p>VIRTUAL CHAMPIONSHIP · COMPROMISO, RESPETO Y COMPETICIÓN</p></footer>
+</body>
+</html>
